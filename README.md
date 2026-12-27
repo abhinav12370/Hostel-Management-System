@@ -13,7 +13,7 @@ A modern Desktop Application built with Python and CustomTkinter featuring a Spl
 
 ## 🚀 Setup
 1. Keep `hostel.png` in the project folder.
-2. Ensure database password is `abhi@123`.
+2. Ensure database password is `Ensure database password is configured in database.py`.
 3. Run `python main.py`
 4. **Admin Login:** `abhinav` / `12345`
 5. **Guard Login:** `guard` / `1234`
