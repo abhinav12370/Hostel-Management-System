@@ -12,8 +12,26 @@ A modern Desktop Application built with Python and CustomTkinter featuring a Spl
 - **Security:** Guard terminal for In/Out logs.
 
 ## 🚀 Setup
+## Installation & Setup
+
 1. Keep `hostel.png` in the project folder.
-2. Ensure database password is `Ensure database password is configured in database.py`.
-3. Run `python main.py`
-4. **Admin Login:** `abhinav` / `12345`
-5. **Guard Login:** `guard` / `1234`
+2. Configure your MySQL database credentials in `database.py`.
+3. Install dependencies:
+
+   ```bash
+   pip install -r requriment.txt
+   ```
+
+4. Run the application:
+
+   ```bash
+   python main.py
+   ```
+
+## Login Credentials
+
+- **Admin Login:** `abhinav` / `12345`
+- **Guard Login:** `guard` / `1234`
+
+*Note: These are demo login credentials.*
+
